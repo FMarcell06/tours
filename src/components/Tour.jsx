@@ -10,9 +10,11 @@ export const Tour = () => {
         getData(setData)
     },[])
     data && console.log(data);
+
+    
     
   return (
-    <div className='flex flex-wrap gap-4 p-5 justify-between items-center'>
+    <div className='flex flex-1 flex-wrap gap-4 p-5 justify-center items-center h-[auto] w-[100vw] bg-amber-500'>
         {data && data.map(obj=><MyCard key={obj.id} {...obj}/>)}
     </div>
   )
